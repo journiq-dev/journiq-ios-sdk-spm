@@ -1,0 +1,17 @@
+name: Verify Swift Package Manifest
+
+on:
+  push:
+    branches: [main]
+    tags: ['*']
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: macos-15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate Package.swift
+        run: swift package dump-package >/dev/null && echo "Package.swift is valid"
