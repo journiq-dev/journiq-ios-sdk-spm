@@ -1,8 +1,8 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-let version = "0.7.0"
-let checksum = "9c4c814c4a2cb9c0c7198717f3cbe5c9af6e6385e8cac9545b2228b8c0671554"
+let version = "0.8.0"
+let checksum = "a9f96d7a998394838c737c47be34111ee3551b1cde1efd26c2ca7400fe2fea6c"
 
 let package = Package(
     name: "JourniqSDK",
